@@ -19,6 +19,7 @@ Le attività sono pagine web statiche: non serve installare nulla. Basta aprire 
 | FONDAMENTI | Escape room | La Squadra Anti-Spettri | Architettura degli elaboratori e Sistema Operativi | [Apri](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/) |
 | FONDAMENTI | Flash Card | Le Carte della Squadra Anti-Spettri |Flash card di ripasso generale su architettura degli elaboratori e sistema operativo | [Apri](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/) |
 | HTML | Escape room | La Cripta del Conte Markup | HTML5: struttura del documento, testi, liste, tabelle, immagini e collegamenti | [Apri](https://micsalv.github.io/didattica-informatica/html/escape-room/la-cripta-del-conte-markup/) |
+| HTML | Escape room | Il Villaggio di Mastro Div | HTML5 + CSS3: selettori, box model, div e posizionamento, tag semantici e sfondi. | [Apri](https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div//) |
 
 ## Struttura del repository
 
