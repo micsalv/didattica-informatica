@@ -1,40 +1,69 @@
+![Didattica Informatica — Imparare facendo. Michele Salvemini](./banner.svg)
+
 # Didattica Informatica
 
-Attività didattiche interattive (escape room, flashcard, quiz, mappe mentali e altro) per l'insegnamento dell'Informatica nel Liceo Scientifico – opzione Scienze Applicate.
+Risorse didattiche interattive per l'insegnamento dell'Informatica nel Liceo Scientifico – opzione Scienze Applicate, rivolte a studenti e docenti della scuola secondaria di secondo grado.
 
-**Autore:** Michele Salvemini
+Le attività favoriscono la comprensione attraverso il problem solving, la sperimentazione e la pratica laboratoriale. Non occorre installare alcun programma: le risorse sono utilizzabili direttamente nel browser, da computer o smartphone.
 
-## Come si usa
+**Autore:** [Michele Salvemini](https://github.com/micsalv)
 
-Le attività sono pagine web statiche: non serve installare nulla. Basta aprire il link dell'attività dal catalogo qui sotto, da computer o da smartphone.
+## 01 / Catalogo delle attività
 
-## Catalogo
+Seleziona il titolo di un'attività per avviarla online.
 
-| Ambito | Tipo | Attività | Argomento | Link |
-|---|---|---|---|---|
-| C | Escape room | Il Laboratorio del Codice Perduto | Operatori composti, pre/post incremento e decremento, doppia assegnazione | [Apri](https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/) |
-| C | Escape room | La Notte del Lupo Rand | Struttura sequenza: `printf` e `scanf`, `/` e `%`, cast, `char` e ASCII, numeri e caratteri casuali con `rand()` | [Apri](https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/) |
-| CPP | Escape room | Il codice di Babbo Natale | Struttura selezione e operatori logici | [Apri](https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-codice-di-babbo-natale/) |
-| CPP | Escape room | Il Guastafeste Verde | Procedure e Funzioni | [Apri](https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-guastafeste-verde/) |
-| FONDAMENTI | Escape room | La Squadra Anti-Spettri | Architettura degli elaboratori e Sistema Operativi | [Apri](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/) |
-| FONDAMENTI | Flash Card | Le Carte della Squadra Anti-Spettri |Flash card di ripasso generale su architettura degli elaboratori e sistema operativo | [Apri](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/) |
-| HTML | Escape room | La Cripta del Conte Markup | HTML5: struttura del documento, testi, liste, tabelle, immagini e collegamenti | [Apri](https://micsalv.github.io/didattica-informatica/html/escape-room/la-cripta-del-conte-markup/) |
-| HTML | Escape room | Il Villaggio di Mastro Div | HTML5 + CSS3: selettori, box model, div e posizionamento, tag semantici e sfondi. | [Apri](https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div//) |
+### Programmazione C
 
-## Struttura del repository
+| Attività | Tipo | Argomento |
+|---|---|---|
+| [Il Laboratorio del Codice Perduto](https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/) | Escape room | Operatori composti, pre/post incremento e decremento, doppia assegnazione |
+| [La Notte del Lupo Rand](https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/) | Escape room | Struttura sequenza: `printf` e `scanf`, `/` e `%`, cast, `char` e ASCII, numeri e caratteri casuali con `rand()` |
 
-Ogni attività si trova in una cartella con il percorso `ambito / tipo / attività`.
+### Programmazione C++
 
-- **Ambito:** `c`, `cpp`, `python`, `sql`, `html`, `reti`, `sicurezza`, `fondamenti`.
-- **Tipo:** `escape-room`, `flashcard`, `quiz`, `mappe-mentali`.
-- **Attività:** titolo in minuscolo, parole separate da trattini (kebab-case), senza spazi né caratteri speciali.
-- **Autonomia:** ogni attività contiene tutti i propri file (struttura, stile e comportamento separati, più le eventuali immagini nella sottocartella `immagini/`) e non dipende da altre cartelle, così può essere spostata o copiata senza modifiche.
+| Attività | Tipo | Argomento |
+|---|---|---|
+| [Il codice di Babbo Natale](https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-codice-di-babbo-natale/) | Escape room | Struttura selezione e operatori logici |
+| [Il Guastafeste Verde](https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-guastafeste-verde/) | Escape room | Procedure e funzioni |
 
-## Avvertenza
+### Fondamenti di Informatica
 
-Le attività sono pensate per l'esercitazione e il ripasso, non per la valutazione. Trattandosi di pagine eseguite nel browser, le risposte possono essere ricavate dal codice sorgente da chi lo desidera.
+| Attività | Tipo | Argomento |
+|---|---|---|
+| [La Squadra Anti-Spettri](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/) | Escape room | Architettura degli elaboratori e sistemi operativi |
+| [Le Carte della Squadra Anti-Spettri](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/) | Flashcard | Ripasso generale su architettura degli elaboratori e sistemi operativi |
 
-## Licenza
+### HTML e CSS
+
+| Attività | Tipo | Argomento |
+|---|---|---|
+| [La Cripta del Conte Markup](https://micsalv.github.io/didattica-informatica/html/escape-room/la-cripta-del-conte-markup/) | Escape room | HTML5: struttura del documento, testi, liste, tabelle, immagini e collegamenti |
+| [Il Villaggio di Mastro Div](https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div/) | Escape room | HTML5 e CSS3: selettori, box model, div e posizionamento, tag semantici e sfondi |
+
+## 02 / Utilizzo didattico
+
+- **Studenti:** utilizzare le attività per esercitarsi, consolidare le conoscenze e ripassare gli argomenti affrontati in classe.
+- **Docenti:** integrare le risorse nelle attività di laboratorio, recupero e consolidamento, in funzione del percorso didattico.
+
+**Avvertenza:** le attività sono pensate per l'esercitazione e il ripasso, non per la valutazione. Trattandosi di pagine eseguite nel browser, le risposte possono essere ricavate dal codice sorgente.
+
+### Altri strumenti didattici
+
+**Convertitori di Base** — strumenti interattivi per lo studio dei sistemi di numerazione: calcolo posizionale, divisioni successive e raggruppamento dei bit.
+
+[Utilizza gli strumenti online](https://micsalv.github.io/convertitori-binari/) · [Repository](https://github.com/micsalv/convertitori-binari)
+
+## 03 / Struttura del repository
+
+Ogni attività si trova in una cartella con il percorso `ambito/tipo/attività`.
+
+- **Ambiti attualmente presenti:** `c`, `cpp`, `html`, `fondamenti-informatica`.
+- **Altri ambiti previsti:** `python`, `sql`, `reti`, `sicurezza`.
+- **Tipi di attività:** `escape-room`, `flashcard`; previsti anche `quiz` e `mappe-mentali`.
+- **Nomenclatura:** titoli delle cartelle in minuscolo, parole separate da trattini (kebab-case), senza spazi né caratteri speciali.
+- **Autonomia:** ogni attività contiene i propri file HTML, CSS e JavaScript, separati, e le eventuali immagini nella sottocartella `immagini/`. Le attività non dipendono da altre cartelle e possono essere spostate o copiate senza modifiche.
+
+## 04 / Licenza e attribuzione
 
 © 2026 Michele Salvemini. Tutti i materiali del repository (contenuti didattici, codice HTML, CSS e JavaScript) sono rilasciati con licenza [Creative Commons Attribuzione – Non commerciale – Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). Vedi il file [LICENSE](LICENSE).
 
@@ -42,8 +71,12 @@ In sintesi:
 
 - si possono usare in classe e condividere nella versione originale, citando l'autore;
 - non si possono usare a fini commerciali;
-- non si possono modificare né pubblicare versioni modificate.
+- non si possono condividere versioni modificate; per gli adattamenti non consentiti dalla licenza occorre il permesso dell'autore.
 
 Esempio di citazione: «Il Laboratorio del Codice Perduto» di Michele Salvemini, CC BY-NC-ND 4.0.
 
-Per usi non previsti dalla licenza, ad esempio un adattamento, è possibile contattare l'autore tramite il suo profilo GitHub.
+Per usi non previsti dalla licenza è possibile contattare l'autore tramite il suo [profilo GitHub](https://github.com/micsalv).
+
+---
+
+Se trovi utili queste risorse, puoi sostenere la visibilità del progetto assegnando una Star al repository o condividendo il catalogo con altri docenti.
