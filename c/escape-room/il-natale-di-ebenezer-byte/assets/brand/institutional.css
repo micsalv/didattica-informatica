@@ -1,0 +1,40 @@
+/* SALVEMINI / LAB — fascia istituzionale a tutta larghezza. */
+.slab-footer {
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+    container-type: inline-size;
+    width: auto;
+    margin: 30px calc(-1 * var(--slab-body-inset, 20px)) calc(-1 * var(--slab-body-inset, 20px));
+    padding: 12px clamp(16px, 3vw, 40px) 10px;
+    border-top: 1px solid #566680;
+    background: #111B31;
+    color: #D5DDE9;
+    font: 1rem/1.5 Arial, Helvetica, sans-serif;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.slab-footer .slab-top { display: grid; gap: 8px; align-items: center; }
+.slab-footer .slab-signature img { display: block; width: 200px; max-width: 100%; height: auto; margin: 0 auto; }
+.slab-footer .slab-signature .slab-extended { display: none; }
+.slab-footer .slab-author { margin: 0; color: #FFFFFF; }
+.slab-footer .slab-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 16px; }
+.slab-footer a { color: #D5DDE9; text-decoration: underline; text-underline-offset: 3px; display: inline-flex; min-height: 24px; align-items: center; }
+.slab-footer a:focus-visible { outline: 2px solid #FFB38F; outline-offset: 3px; }
+.slab-footer .slab-legal { border-top: 1px solid #566680; margin-top: 8px; padding-top: 6px; font-size: 0.875rem; }
+.slab-footer .slab-legal p { margin: 2px 0; }
+.slab-footer .slab-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@container (min-width: 320px) {
+    .slab-footer .slab-signature .slab-extended { display: block; width: 320px; }
+    .slab-footer .slab-signature .slab-compact { display: none; }
+}
+@container (min-width: 700px) {
+    .slab-footer .slab-top { grid-template-columns: 320px minmax(0, 1fr); gap: 24px; text-align: right; }
+    .slab-footer .slab-signature img { margin: 0; }
+    .slab-footer .slab-meta { display: grid; grid-template-rows: 1fr 1fr; align-items: center; min-height: 71px; }
+    .slab-footer .slab-links { justify-content: flex-end; }
+    .slab-footer .slab-legal p { display: inline; }
+    .slab-footer .slab-legal p + p::before { content: " · "; }
+}
+@media (max-width: 600px) { .slab-footer.slab-flashcard { --slab-body-inset: 12px; } }
