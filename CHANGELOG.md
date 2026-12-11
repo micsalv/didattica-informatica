@@ -2,7 +2,13 @@
 
 ## Unreleased
 
-Nessuna modifica successiva registrata.
+### v1.1.0 — candidata (data di rilascio da definire)
+
+- Aggiunta di **Il Natale di Ebenezer Byte v1.0.0**: 20 enigmi sulla selezione in C, progressione 4/8/8, illustrazioni Canva.
+- Configurazione, enigmi e motore separati; asset istituzionali locali, footer e favicon Fusion Micro.
+- Revisione disciplinare e collaudo automatizzato del candidato locale; sette gruppi di controlli manuali positivi riferiti dal docente.
+- Le otto attività esistenti, i master e le licenze restano invariati. Archivio docente escluso dal repository pubblico.
+- Merge, deployment, tag e release non ancora autorizzati.
 
 ## v1.0.0 — 2026-12-11
 
