@@ -12,7 +12,7 @@ Un progetto del Prof. [Michele Salvemini](https://github.com/micsalv), parte di 
 
 [Portale SALVEMINI / LAB](https://micsalv.github.io/) · [Registro delle modifiche](CHANGELOG.md)
 
-**Versione candidata del repository:** v1.0.0 — non ancora rilasciata. I collegamenti online puntano alle attività attualmente pubblicate.
+**Versione del repository:** v1.0.0. Le attività del rebranding sono online dall’11 dicembre 2026.
 
 ## 01 / Catalogo delle attività
 
@@ -20,28 +20,28 @@ Seleziona il titolo di un'attività per avviarla online.
 
 ### Programmazione C
 
-| Attività | Tipo | Classi | Argomento | Versione candidata |
+| Attività | Tipo | Classi | Argomento | Versione |
 |---|---|---|---|---|
 | [Il Laboratorio del Codice Perduto](https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/) | Escape room | II–III | Operatori composti, pre/post incremento e decremento, doppia assegnazione | 2.3.0 |
 | [La Notte del Lupo Rand](https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/) | Escape room | II–III | Struttura sequenza: `printf` e `scanf`, `/` e `%`, cast, `char` e ASCII, numeri e caratteri casuali con `rand()` | 1.1.0 |
 
 ### Programmazione C++
 
-| Attività | Tipo | Classi | Argomento | Versione candidata |
+| Attività | Tipo | Classi | Argomento | Versione |
 |---|---|---|---|---|
 | [Il Codice di Babbo Natale](https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-codice-di-babbo-natale/) | Escape room | II–III | Struttura selezione e operatori logici | 1.1.0 |
 | [Il Guastafeste Verde](https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-guastafeste-verde/) | Escape room | III | Procedure e funzioni | 1.1.0 |
 
 ### Fondamenti di Informatica
 
-| Attività | Tipo | Classi | Argomento | Versione candidata |
+| Attività | Tipo | Classi | Argomento | Versione |
 |---|---|---|---|---|
 | [La Squadra Anti-Spettri](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/) | Escape room | I | Architettura degli elaboratori e sistemi operativi | 1.1.0 |
 | [Le Carte della Squadra](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/) | Flashcard | I | Ripasso generale su architettura degli elaboratori e sistemi operativi | 1.2.0 |
 
 ### HTML e CSS
 
-| Attività | Tipo | Classi | Argomento | Versione candidata |
+| Attività | Tipo | Classi | Argomento | Versione |
 |---|---|---|---|---|
 | [La Cripta del Conte Markup](https://micsalv.github.io/didattica-informatica/html/escape-room/la-cripta-del-conte-markup/) | Escape room | IV | HTML5: struttura del documento, testi, liste, tabelle, immagini e collegamenti | 1.2.0 |
 | [Il Villaggio di Mastro Div](https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div/) | Escape room | IV | HTML5 e CSS3: selettori, box model, div e posizionamento, tag semantici e sfondi | 1.1.0 |

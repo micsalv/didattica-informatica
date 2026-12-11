@@ -4,7 +4,7 @@ Escape room di Halloween a risposta multipla per esercitarsi con il linguaggio C
 
 **Autore:** Michele Salvemini
 
-**Versione candidata:** 2.3.0 (non ancora rilasciata)
+**Versione:** 2.3.0
 
 **Versione precedente:** 2.2
 

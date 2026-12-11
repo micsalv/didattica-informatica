@@ -4,7 +4,7 @@ Escape room di Halloween a tema vampiri, a risposta multipla, per ripassare l'HT
 
 **Autore:** Michele Salvemini
 
-**Versione candidata:** 1.2.0 (non ancora rilasciata)
+**Versione:** 1.2.0
 
 **Versione precedente:** 1.1
 

@@ -4,7 +4,7 @@ Escape room natalizia, a risposta multipla, per ripassare il CSS3: selettori, bo
 
 **Autore:** Michele Salvemini
 
-**Versione candidata:** 1.1.0 (non ancora rilasciata)
+**Versione:** 1.1.0
 
 **Versione precedente:** 1.0
 

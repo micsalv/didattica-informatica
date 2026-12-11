@@ -4,7 +4,7 @@ Flash card di ripasso generale a tema Halloween, nello stesso stile dell'escape 
 
 **Autore:** Michele Salvemini
 
-**Versione candidata:** 1.2.0 (non ancora rilasciata)
+**Versione:** 1.2.0
 
 **Versione precedente:** 1.1
 

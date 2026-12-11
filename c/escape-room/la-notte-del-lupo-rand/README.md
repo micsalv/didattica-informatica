@@ -4,7 +4,7 @@ Escape room a tema lupi mannari, a risposta multipla, per ripassare il linguaggi
 
 **Autore:** Michele Salvemini
 
-**Versione candidata:** 1.1.0 (non ancora rilasciata)
+**Versione:** 1.1.0
 
 **Versione precedente:** 1.0
 
