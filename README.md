@@ -12,7 +12,7 @@ Un progetto del Prof. [Michele Salvemini](https://github.com/micsalv), parte di 
 
 [Portale SALVEMINI / LAB](https://micsalv.github.io/) · [Registro delle modifiche](CHANGELOG.md)
 
-**Versione candidata del repository:** v1.1.0. Le otto attività della v1.0.0 sono online dall’11 dicembre 2026; la nuova attività è in attesa di pubblicazione.
+**Versione del repository:** [v1.1.0](https://github.com/micsalv/didattica-informatica/releases/tag/v1.1.0), pubblicata l’11 dicembre 2026. Le nove attività sono online; il docente ne ha confermato il funzionamento.
 
 ## 01 / Catalogo delle attività
 
