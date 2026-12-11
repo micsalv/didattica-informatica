@@ -2,7 +2,13 @@
 
 Escape room natalizia, a risposta multipla, per ripassare il CSS3: selettori, box model, `div` e posizionamento, tag semantici e sfondi.
 
-**Autore:** Michele Salvemini **Versione:** 1.0 **Apri l'attività:** https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div/
+**Autore:** Michele Salvemini
+
+**Versione:** 1.0
+
+**Apri l'attività:** https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div/
+
+**Progetto:** [SALVEMINI / LAB — Didattica Informatica](../../../README.md) · [Portale](https://micsalv.github.io/)
 
 ## Obiettivo
 
@@ -45,13 +51,14 @@ Il punteggio massimo è 110 punti (20 × 5 + 10 di bonus). I valori sono costant
 | - | - |
 | `index.html` | Struttura della pagina |
 | `style.css` | Stile grafico |
+| `assets/brand/` | Firma istituzionale, favicon e foglio `institutional.css` |
 | `script.js` | Enigmi, verifica delle risposte e logica del gioco |
 | `immagini/` | Le 20 illustrazioni delle tappe (`room-01-cancello.jpg` ... `room-20-albero-acceso.jpg`) |
 
 
 ## Illustrazioni
 
-Le 20 illustrazioni vanno generate con l'intelligenza artificiale di **Canva** a partire da indicazioni scritte dall'autore, che le ha selezionate. Non raffigurano persone reali.
+Le 20 illustrazioni sono state generate con l'intelligenza artificiale di **Canva** a partire da indicazioni scritte dall'autore, che le ha selezionate. Non raffigurano persone reali.
 
 - Formato: JPG, 1280 × 698 pixel, una per ogni tappa. I nomi seguono lo schema `room-NN-nome.jpg`.
 
@@ -61,3 +68,4 @@ Le 20 illustrazioni vanno generate con l'intelligenza artificiale di **Canva** a
 
 © 2026 Michele Salvemini, licenza [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): uso in classe e condivisione della versione originale con citazione dell'autore; vietati l'uso commerciale e la pubblicazione di versioni modificate. Vedi il file `LICENSE` nella radice del repository.
 
+Gli elementi di identità istituzionale SALVEMINI / LAB sono soggetti alle condizioni separate in [BRAND-RIGHTS.md](../../../BRAND-RIGHTS.md).

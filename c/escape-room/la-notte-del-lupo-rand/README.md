@@ -3,8 +3,12 @@
 Escape room a tema lupi mannari, a risposta multipla, per ripassare il linguaggio C sulla struttura sequenza.
 
 **Autore:** Michele Salvemini
+
 **Versione:** 1.0
+
 **Apri l'attività:** https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/
+
+**Progetto:** [SALVEMINI / LAB — Didattica Informatica](../../../README.md) · [Portale](https://micsalv.github.io/)
 
 ## Obiettivo
 
@@ -20,7 +24,7 @@ L'attività è complementare a «Il Laboratorio del Codice Perduto», che tratta
 
 ## Destinatari
 
-- **Classe:** studenti che hanno svolto le esercitazioni di C sulla struttura sequenza (SEQ010-SEQ270)
+- **Classi:** seconde e terze, studenti che hanno svolto le esercitazioni di C sulla struttura sequenza (SEQ010-SEQ270)
 - **Tempo stimato:** massimo 60 minuti
 - **Prerequisiti:** dispensa «Dal Problema al Codice – Linguaggio C – La Struttura Sequenza».
 
@@ -48,6 +52,7 @@ Il punteggio massimo è 110 punti (20 × 5 + 10 di bonus). I valori sono costant
 |---|---|
 | `index.html` | Struttura della pagina |
 | `style.css` | Stile grafico |
+| `assets/brand/` | Firma istituzionale, favicon e foglio `institutional.css` |
 | `script.js` | Enigmi, verifica delle risposte e logica del gioco |
 | `immagini/` | Le 20 illustrazioni delle tappe (`room-01-cancello.jpg` ... `room-20-lupo.jpg`) |
 
@@ -61,3 +66,5 @@ Le 20 illustrazioni sono state generate con l'intelligenza artificiale **Gemini*
 ## Licenza
 
 © 2026 Michele Salvemini, licenza [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): uso in classe e condivisione della versione originale con citazione dell'autore; vietati l'uso commerciale e la pubblicazione di versioni modificate. Vedi il file `LICENSE` nella radice del repository.
+
+Gli elementi di identità istituzionale SALVEMINI / LAB sono soggetti alle condizioni separate in [BRAND-RIGHTS.md](../../../BRAND-RIGHTS.md).

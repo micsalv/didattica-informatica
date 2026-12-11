@@ -3,8 +3,12 @@
 Escape room di Halloween a tema vampiri, a risposta multipla, per ripassare l'HTML5.
 
 **Autore:** Michele Salvemini
+
 **Versione:** 1.1
+
 **Apri l'attività:** https://micsalv.github.io/didattica-informatica/html/escape-room/la-cripta-del-conte-markup/
+
+**Progetto:** [SALVEMINI / LAB — Didattica Informatica](../../../README.md) · [Portale](https://micsalv.github.io/)
 
 ## Obiettivo
 
@@ -12,7 +16,7 @@ Esercitarsi a leggere e correggere codice HTML5 sugli argomenti delle dispense e
 
 ## Destinatari
 
-- **Classe:** studenti che hanno svolto le esercitazioni HTML (HTM010-HTM170)
+- **Classe:** quarte, studenti che hanno svolto le esercitazioni HTML (HTM010-HTM170)
 - **Tempo stimato:** massimo 60 minuti
 - **Prerequisiti:** dispensa «Dal Problema al Codice – Linguaggio HTML5 – La Struttura dei Contenuti».
 
@@ -40,6 +44,7 @@ Il punteggio massimo è 110 punti (20 × 5 + 10 di bonus). I valori sono costant
 |---|---|
 | `index.html` | Struttura della pagina |
 | `style.css` | Stile grafico |
+| `assets/brand/` | Firma istituzionale, favicon e foglio `institutional.css` |
 | `script.js` | Enigmi, verifica delle risposte e logica del gioco |
 | `immagini/` | Le 20 illustrazioni delle stanze (`room-01-portone.jpg` ... `room-20-alba.jpg`) |
 
@@ -53,3 +58,5 @@ Le 20 illustrazioni sono state generate con l'intelligenza artificiale **Gemini*
 ## Licenza
 
 © 2026 Michele Salvemini, licenza [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): uso in classe e condivisione della versione originale con citazione dell'autore; vietati l'uso commerciale e la pubblicazione di versioni modificate. Vedi il file `LICENSE` nella radice del repository.
+
+Gli elementi di identità istituzionale SALVEMINI / LAB sono soggetti alle condizioni separate in [BRAND-RIGHTS.md](../../../BRAND-RIGHTS.md).
