@@ -4,7 +4,9 @@ Flash card di ripasso generale a tema Halloween, nello stesso stile dell'escape 
 
 **Autore:** Michele Salvemini
 
-**Versione:** 1.1
+**Versione candidata:** 1.2.0 (non ancora rilasciata)
+
+**Versione precedente:** 1.1
 
 **Apri l'attività:** [https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/) 
 

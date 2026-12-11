@@ -4,7 +4,9 @@ Escape room a tema Halloween, a risposta multipla, per ripassare architettura de
 
 **Autore:** Michele Salvemini
 
-**Versione:** 1.0
+**Versione candidata:** 1.1.0 (non ancora rilasciata)
+
+**Versione precedente:** 1.0
 
 **Apri l'attività:** [https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/) 
 

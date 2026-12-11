@@ -4,7 +4,9 @@ Escape room di Halloween a risposta multipla per esercitarsi con il linguaggio C
 
 **Autore:** Michele Salvemini
 
-**Versione:** 2.2
+**Versione candidata:** 2.3.0 (non ancora rilasciata)
+
+**Versione precedente:** 2.2
 
 **Apri l'attività:** https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/
 

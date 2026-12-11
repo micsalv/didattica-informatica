@@ -4,7 +4,9 @@ Escape room a tema natalizio, a risposta multipla, per ripassare il linguaggio C
 
 **Autore:** Michele Salvemini
 
-**Versione:** 1.0
+**Versione candidata:** 1.1.0 (non ancora rilasciata)
+
+**Versione precedente:** 1.0
 
 **Apri l'attività:** [(link)](https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-codice-di-babbo-natale/index.html)
 

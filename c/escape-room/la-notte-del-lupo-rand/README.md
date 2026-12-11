@@ -4,7 +4,9 @@ Escape room a tema lupi mannari, a risposta multipla, per ripassare il linguaggi
 
 **Autore:** Michele Salvemini
 
-**Versione:** 1.0
+**Versione candidata:** 1.1.0 (non ancora rilasciata)
+
+**Versione precedente:** 1.0
 
 **Apri l'attività:** https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/
 

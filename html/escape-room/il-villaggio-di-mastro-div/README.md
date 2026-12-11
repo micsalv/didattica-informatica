@@ -4,7 +4,9 @@ Escape room natalizia, a risposta multipla, per ripassare il CSS3: selettori, bo
 
 **Autore:** Michele Salvemini
 
-**Versione:** 1.0
+**Versione candidata:** 1.1.0 (non ancora rilasciata)
+
+**Versione precedente:** 1.0
 
 **Apri l'attività:** https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div/
 

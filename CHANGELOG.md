@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Versione candidata: v1.0.0 (data di rilascio da definire).
+
 ### Identita e interfaccia
 - Integrazione SALVEMINI / LAB nelle otto attivita: footer full-width responsive, favicon Fusion Micro, collegamenti istituzionali e asset locali.
 - Banner e Social Preview del Product Kit v1.0; aggiornamento del catalogo e dei README.
@@ -13,5 +15,19 @@
 
 ### Compatibilita e verifiche
 - Percorsi pubblici, motori JavaScript, CSS narrativi, 120 immagini e dati delle flashcard preservati.
-- Collaudo completo e versione finale ancora da approvare; nessun rilascio dichiarato.
-- Le versioni delle singole attivita restano quelle della baseline fino al Gate F.
+- Collaudo completo e approvazione Gate F/G ancora da completare; nessun rilascio dichiarato.
+- Incrementi MINOR approvati al checkpoint 06.01; i commenti dei motori JavaScript e dei CSS narrativi conservano la revisione storica dei componenti.
+
+### Versioni candidate delle attività
+
+| Attività | Precedente | Candidata |
+|---|---|---|
+| Il Laboratorio del Codice Perduto | 2.2 | 2.3.0 |
+| La Notte del Lupo Rand | 1.0 | 1.1.0 |
+| Il Codice di Babbo Natale | 1.0 | 1.1.0 |
+| Il Guastafeste Verde | 1.0 | 1.1.0 |
+| La Squadra Anti-Spettri | 1.0 | 1.1.0 |
+| Le Carte della Squadra | 1.1 | 1.2.0 |
+| Il Villaggio di Mastro Div | 1.0 | 1.1.0 |
+| La Cripta del Conte Markup | 1.1 | 1.2.0 |
+
