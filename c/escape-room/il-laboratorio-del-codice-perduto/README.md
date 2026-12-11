@@ -3,8 +3,14 @@
 Escape room di Halloween a risposta multipla per esercitarsi con il linguaggio C/C++.
 
 **Autore:** Michele Salvemini
-**Versione:** 2.2
+
+**Versione candidata:** 2.3.0 (non ancora rilasciata)
+
+**Versione precedente:** 2.2
+
 **Apri l'attività:** https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/
+
+**Progetto:** [SALVEMINI / LAB — Didattica Informatica](../../../README.md) · [Portale](https://micsalv.github.io/)
 
 ## Obiettivo
 
@@ -44,15 +50,15 @@ Il punteggio massimo è 85 punti (15 × 5 + 10 di bonus). I valori sono costanti
 |---|---|
 | `index.html` | Struttura della pagina |
 | `style.css` | Stile grafico |
+| `assets/brand/` | Firma istituzionale, favicon e foglio `institutional.css` |
 | `script.js` | Enigmi, verifica delle risposte e logica del gioco |
 
 ## Illustrazioni
 
-Le 20 illustrazioni sono state generate con l'intelligenza artificiale **Gemini** (Google) a partire da indicazioni scritte dall'autore, che le ha selezionate. Non raffigurano persone reali.
-
-- I nomi seguono lo schema `room-NN-nome.jpg`.
-- Il file `LICENSE` del repository si applica al codice e ai testi. Per le illustrazioni valgono le condizioni d'uso del servizio con cui sono state generate.
+Questa attività non contiene illustrazioni narrative esterne.
 
 ## Licenza
 
 © 2026 Michele Salvemini, licenza [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): uso in classe e condivisione della versione originale con citazione dell'autore; vietati l'uso commerciale e la pubblicazione di versioni modificate. Vedi il file `LICENSE` nella radice del repository.
+
+Gli elementi di identità istituzionale SALVEMINI / LAB sono soggetti alle condizioni separate in [BRAND-RIGHTS.md](../../../BRAND-RIGHTS.md).

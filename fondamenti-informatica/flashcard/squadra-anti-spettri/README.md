@@ -2,7 +2,15 @@
 
 Flash card di ripasso generale a tema Halloween, nello stesso stile dell'escape room **La Squadra Anti-Spettri**, su architettura degli elaboratori e sistema operativo: 44 carte per tutta la classe.
 
-**Autore:** Michele Salvemini **Versione:** 1.1 **Apri l'attività:** [https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/) 
+**Autore:** Michele Salvemini
+
+**Versione candidata:** 1.2.0 (non ancora rilasciata)
+
+**Versione precedente:** 1.1
+
+**Apri l'attività:** [https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/](https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/) 
+
+**Progetto:** [SALVEMINI / LAB — Didattica Informatica](../../../README.md) · [Portale](https://micsalv.github.io/)
 
 ## Obiettivo
 
@@ -52,6 +60,7 @@ I progressi e le impostazioni sono salvati solo nel browser del dispositivo (`lo
 | - | - |
 | `index.html` | Struttura della pagina |
 | `style.css` | Stile grafico (tema dell'escape room più gli stili delle carte) |
+| `assets/brand/` | Firma istituzionale, favicon e foglio `institutional.css` |
 | `script.js` | Le 44 carte, i filtri per dispensa e argomento, l'autovalutazione e le impostazioni |
 
 
@@ -59,3 +68,4 @@ I progressi e le impostazioni sono salvati solo nel browser del dispositivo (`lo
 
 © 2026 Michele Salvemini, licenza [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): uso in classe e condivisione della versione originale con citazione dell'autore; vietati l'uso commerciale e la pubblicazione di versioni modificate. Vedi il file `LICENSE` nella radice del repository.
 
+Gli elementi di identità istituzionale SALVEMINI / LAB sono soggetti alle condizioni separate in [BRAND-RIGHTS.md](../../../BRAND-RIGHTS.md).
