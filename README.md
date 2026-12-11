@@ -12,7 +12,7 @@ Un progetto del Prof. [Michele Salvemini](https://github.com/micsalv), parte di 
 
 [Portale SALVEMINI / LAB](https://micsalv.github.io/) · [Registro delle modifiche](CHANGELOG.md)
 
-**Versione del repository:** v1.0.0. Le attività del rebranding sono online dall’11 dicembre 2026.
+**Versione candidata del repository:** v1.1.0. Le otto attività della v1.0.0 sono online dall’11 dicembre 2026; la nuova attività è in attesa di pubblicazione.
 
 ## 01 / Catalogo delle attività
 
@@ -24,6 +24,7 @@ Seleziona il titolo di un'attività per avviarla online.
 |---|---|---|---|---|
 | [Il Laboratorio del Codice Perduto](https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/) | Escape room | II–III | Operatori composti, pre/post incremento e decremento, doppia assegnazione | 2.3.0 |
 | [La Notte del Lupo Rand](https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/) | Escape room | II–III | Struttura sequenza: `printf` e `scanf`, `/` e `%`, cast, `char` e ASCII, numeri e caratteri casuali con `rand()` | 1.1.0 |
+| [Il Natale di Ebenezer Byte](https://micsalv.github.io/didattica-informatica/c/escape-room/il-natale-di-ebenezer-byte/) | Escape room | II–III (dopo lo svolgimento dei prerequisiti) | Struttura selezione: `if`, `else`, `else if`, selezioni annidate, confronti, caratteri e numeri casuali | 1.0.0 |
 
 ### Programmazione C++
 
