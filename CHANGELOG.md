@@ -1,6 +1,8 @@
 # CHANGELOG
 
-## Unreleased
+## Unreleased — candidato v1.1.1
+
+- Rettifica editoriale del payoff «Imparare facendo» nel banner, nella Social Preview e nel README; nessuna modifica alle attività didattiche.
 
 - Allineamento documentale post-rilascio; nessuna modifica alle applicazioni o al tag.
 

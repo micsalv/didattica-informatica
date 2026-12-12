@@ -1,4 +1,4 @@
-![Didattica Informatica — Imparare facendo. Michele Salvemini](./banner.svg)
+![Didattica Informatica — Imparare facendo Michele Salvemini](./banner.svg)
 
 # Didattica Informatica
 
@@ -6,7 +6,7 @@ Risorse didattiche interattive per l'insegnamento dell'Informatica nel Liceo Sci
 
 Le attività favoriscono la comprensione attraverso il problem solving, la sperimentazione e la pratica laboratoriale. Non occorre installare alcun programma: le risorse sono utilizzabili direttamente nel browser, da computer o smartphone.
 
-**Imparare facendo.**
+**Imparare facendo**
 
 Un progetto del Prof. [Michele Salvemini](https://github.com/micsalv), parte di **SALVEMINI / LAB — Computer Science Education**.
 
